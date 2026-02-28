@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Capybara Corner</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet" />
+	<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+	<header class="hero">
+		<h1>Capybara Corner</h1>
+		<p>
+			Welcome to the chillest animal fan page. Capybaras are <strong>friendly</strong>,
+			<em>social</em>, and usually very <mark>unbothered</mark>.
+		</p>
+		<button id="factBtn" type="button">Give me a capybara fact</button>
+		<p id="fact" aria-live="polite"></p>
+	</header>
+
+	<main>
+		<section class="card">
+			<h2>Why people love capybaras</h2>
+			<ul>
+				<li>They are the world’s largest rodents.</li>
+				<li>They are excellent swimmers.</li>
+				<li>They get along with many other animals.</li>
+				<li>They look calm almost all the time.</li>
+			</ul>
+		</section>
+
+		<section class="card">
+			<h2>Useful links</h2>
+			<p>
+				Learn more on
+				<a href="https://en.wikipedia.org/wiki/Capybara" target="_blank" rel="noopener noreferrer">Wikipedia</a>
+				or check fun photos on
+				<a href="https://github.com/topics/capybara" target="_blank" rel="noopener noreferrer">GitHub</a>.
+			</p>
+		</section>
+
+		<section class="card image-generator">
+			<h2>Cute capybara generator</h2>
+			<button id="imageBtn" type="button">Generate cute capybara image</button>
+			<img
+				id="capyImage"
+				alt="A cute capybara"
+				loading="lazy"
+				src=""
+			/>
+		</section>
+	</main>
+
+	<footer>
+		<p>Made with calm vibes and capybara energy.</p>
+	</footer>
+
+	<script src="script.js"></script>
+</body>
+</html>

@@ -3,24 +3,37 @@
 <head>
 	<meta charset="UTF-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-	<title>Capybara Corner</title>
+	<title>Capybara Corner | Home Page</title>
+	<link rel="icon" type="image/svg+xml" href="favicon.svg" />
 	<link rel="preconnect" href="https://fonts.googleapis.com" />
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 	<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet" />
 	<link rel="stylesheet" href="style.css" />
 </head>
 <body>
+	<a class="corner-icon" href="index.html" aria-label="Capybara Corner home">
+		<img src="favicon.svg" alt="Capybara icon" />
+	</a>
 	<header class="hero">
 		<h1>Capybara Corner</h1>
+		<nav class="top-nav" aria-label="Primary navigation">
+			<a href="index.html">Home</a>
+			<a href="about.html">About</a>
+			<a href="scoops.html">Scoops</a>
+		</nav>
 		<p>
-			Welcome to the chillest animal fan page. Capybaras are <strong>friendly</strong>,
-			<em>social</em>, and usually very <mark>unbothered</mark>.
+			I made this little site because capybaras are <strong>friendly</strong>,
+			<em>social</em>, and honestly very <mark>unbothered</mark> in the best way.
 		</p>
-		<button id="factBtn" type="button">Give me a capybara fact</button>
-		<p id="fact" aria-live="polite"></p>
 	</header>
 
 	<main>
+		<section class="card">
+			<h2>Capybara vibes</h2>
+			<p>One thing I like about them: they always look like they are having a peaceful day.</p>
+			<img class="page-image" src="https://loremflickr.com/900/550/capybara?lock=7" alt="A cute capybara resting by water" loading="lazy" />
+		</section>
+
 		<section class="card">
 			<h2>Why people love capybaras</h2>
 			<ul>
@@ -32,31 +45,21 @@
 		</section>
 
 		<section class="card">
-			<h2>Useful links</h2>
+			<h2>Why I picked this topic</h2>
 			<p>
-				Learn more on
+				I wanted to build something simple with HTML and CSS, and capybaras made it way more fun.
+			</p>
+			<p>
+				If you want extra reading, start with
 				<a href="https://en.wikipedia.org/wiki/Capybara" target="_blank" rel="noopener noreferrer">Wikipedia</a>
-				or check fun photos on
+				and then check
 				<a href="https://github.com/topics/capybara" target="_blank" rel="noopener noreferrer">GitHub</a>.
 			</p>
-		</section>
-
-		<section class="card image-generator">
-			<h2>Cute capybara generator</h2>
-			<button id="imageBtn" type="button">Generate cute capybara image</button>
-			<img
-				id="capyImage"
-				alt="A cute capybara"
-				loading="lazy"
-				src=""
-			/>
 		</section>
 	</main>
 
 	<footer>
 		<p>Made with calm vibes and capybara energy.</p>
 	</footer>
-
-	<script src="script.js"></script>
 </body>
 </html>
